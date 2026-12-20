@@ -1,0 +1,365 @@
+{
+  "id": "ch0_5",
+  "name": "꿈",
+  "events": [
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "어둡다.",
+      "line": 3
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "아무것도 보이지 않는다.",
+      "line": 5
+    },
+    {
+      "type": "effect",
+      "id": "sink",
+      "line": 7
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "귀가 먹먹하다.",
+      "line": 7
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "마치 물속에 가라앉은 기분이었다.",
+      "line": 9
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "천천히 가라앉는 듯, 아래로 하강하는 중.",
+      "line": 11
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "누군가 나를 부르는 소리가 희미하게 들려왔다.",
+      "line": 12
+    },
+    {
+      "type": "effect",
+      "id": "glow",
+      "line": 15
+    },
+    {
+      "type": "dialogue",
+      "speaker": "???",
+      "text": "\"...빠...\"",
+      "line": 15
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "목소리가 잘 들리지 않는다.",
+      "line": 18
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "목소리가 들리는 곳을 향해 팔을 뻗었다.",
+      "line": 19
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "손끝에 무언가 닿았다.",
+      "line": 21
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "따뜻하다.",
+      "line": 22
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "누군가의 손.",
+      "line": 23
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "나는 그 손을 붙잡는다.",
+      "line": 25
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "놓치면 안 될 것 같은 느낌이 들었다.",
+      "line": 27
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "왜인지는 모르겠다.",
+      "line": 29
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "그저—",
+      "line": 31
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "놓으면 안 된다.",
+      "line": 33
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "그 생각만이 들었다.",
+      "line": 34
+    },
+    {
+      "type": "se",
+      "id": "beep",
+      "line": 36
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "...또 이 소리다.",
+      "line": 38
+    },
+    {
+      "type": "se",
+      "id": "alarm",
+      "line": 40
+    },
+    {
+      "type": "effect",
+      "id": "pulse",
+      "line": 42
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "조금씩 소리가 선명해지며",
+      "line": 42
+    },
+    {
+      "type": "se",
+      "id": "alarm",
+      "line": 44
+    },
+    {
+      "type": "effect",
+      "id": "dawn",
+      "line": 46
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "천천히 눈앞이 밝아졌다.",
+      "line": 46
+    },
+    {
+      "type": "effect",
+      "id": "bridge",
+      "line": 48
+    },
+    {
+      "type": "effect",
+      "id": "wake",
+      "line": 50
+    },
+    {
+      "type": "background",
+      "id": "protagonist_room_morning",
+      "line": 51
+    },
+    {
+      "type": "dialogue",
+      "speaker": "user",
+      "text": "\"...!\"",
+      "line": 54
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "눈을 떴다.",
+      "line": 57
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "천장.",
+      "line": 59
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "익숙한 방이었다.",
+      "line": 61
+    },
+    {
+      "type": "se",
+      "id": "alarm",
+      "line": 63
+    },
+    {
+      "type": "effect",
+      "id": "morning",
+      "line": 64
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "고개를 돌리자 핸드폰에서 알림이 울리고 있었다.",
+      "line": 64
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "나는 한동안 멍하니 핸드폰을 바라봤다.",
+      "line": 66
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "심장이 빠르게 뛰고 있었다.",
+      "line": 68
+    },
+    {
+      "type": "dialogue",
+      "speaker": "user",
+      "text": "\"...꿈?\"",
+      "line": 71
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "몸을 일으켰다.",
+      "line": 74
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "기억이 이상할 정도로 선명했다.",
+      "line": 76
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "금요일.",
+      "line": 78
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "목하와 저녁을 먹었다.",
+      "line": 80
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "같이 지하철역까지 걸었다.",
+      "line": 82
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "그리고—",
+      "line": 84
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "열차가 탈선했다.",
+      "line": 86
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "목하가...",
+      "line": 88
+    },
+    {
+      "type": "dialogue",
+      "speaker": "user",
+      "text": "\"...\"",
+      "line": 91
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "나는 머리를 긁적였다.",
+      "line": 94
+    },
+    {
+      "type": "dialogue",
+      "speaker": "user",
+      "text": "\"...개꿈 꿨네.\"",
+      "line": 97
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "휴대폰을 집어 들고 화면을 켰다.",
+      "line": 100
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "목하와의 메시지가 보였다.",
+      "line": 102
+    },
+    {
+      "type": "effect",
+      "id": "phone",
+      "line": 104
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "평소와 다를 것 없는 대화였다.",
+      "line": 106
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "나는 잠시 화면을 바라보다가 휴대폰을 내려놓았다.",
+      "line": 108
+    },
+    {
+      "type": "dialogue",
+      "speaker": "user",
+      "text": "\"...게임을 너무 했나.\"",
+      "line": 111
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "정말 게임을 줄여야하나 그런 생각을 했다.",
+      "line": 114
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "별일 아닐 것이다.",
+      "line": 116
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "그렇게 생각하며",
+      "line": 118
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "나갈 준비를 했다.",
+      "line": 119
+    }
+  ]
+}

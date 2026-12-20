@@ -1,0 +1,52 @@
+{
+  "chapters": {
+    "ch0": [
+      "ch0_1",
+      "ch0_2",
+      "ch0_3",
+      "ch0_4",
+      "ch0_5"
+    ]
+  },
+  "backgrounds": {
+    "university_street_evening": "assets/backgrounds/university_street_evening.webp",
+    "cafe_street_evening": "assets/backgrounds/cafe_street_evening.webp",
+    "subway_entrance_evening": "assets/backgrounds/subway_entrance_evening.webp",
+    "subway_escalator": "assets/backgrounds/subway_escalator.webp",
+    "subway_gate": "assets/backgrounds/subway_gate.webp",
+    "subway_platform": "assets/backgrounds/subway_platform.webp",
+    "protagonist_room_morning": "assets/backgrounds/protagonist_room_morning.webp"
+  },
+  "music": [
+    "title",
+    "daily",
+    "station",
+    "dream",
+    "morning"
+  ],
+  "sounds": [
+    "select",
+    "card",
+    "announce",
+    "train",
+    "rush",
+    "hit",
+    "crash",
+    "ring",
+    "beep",
+    "alarm",
+    "station",
+    "platform"
+  ],
+  "files": {},
+  "phone": {
+    "contact": "mokha",
+    "messages": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  }
+}

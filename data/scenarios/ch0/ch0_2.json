@@ -1,0 +1,464 @@
+{
+  "id": "ch0_2",
+  "name": "지하철역",
+  "events": [
+    {
+      "type": "background",
+      "id": "subway_escalator",
+      "line": 4
+    },
+    {
+      "type": "bgm",
+      "id": "station",
+      "line": 5
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "우리는 에스컬레이터를 내려갔다.",
+      "line": 8
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "늦은 저녁이지만 금요일 저녁이라 그런지 지하철역엔 사람이 제법 붐볐다.",
+      "line": 9
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "마음 같아선 같이 나란히 내려가고 싶었지만 아직 사람이 좀 있었기에 앞뒤로 섰다.",
+      "line": 11
+    },
+    {
+      "type": "show",
+      "character": "mokha",
+      "expression": "기본",
+      "line": 13
+    },
+    {
+      "type": "dialogue",
+      "speaker": "mokha",
+      "text": "\"오빠, 집가서 뭐할꺼야?\"",
+      "line": 15
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "그 말에 잠시 고민했다.",
+      "line": 18
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "금요일이라... 금요일이라면 역시...",
+      "line": 19
+    },
+    {
+      "type": "dialogue",
+      "speaker": "user",
+      "text": "\"음... 역시 게임이려나\"",
+      "line": 22
+    },
+    {
+      "type": "show",
+      "character": "mokha",
+      "expression": "지그시",
+      "line": 24
+    },
+    {
+      "type": "dialogue",
+      "speaker": "mokha",
+      "text": "\"...\"",
+      "line": 26
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "왜 그런 눈으로 보는거니. 괜히 뭔가 크게 잘못한거 같잖아.",
+      "line": 29
+    },
+    {
+      "type": "dialogue",
+      "speaker": "user",
+      "text": "\"왜그래.\"",
+      "line": 32
+    },
+    {
+      "type": "show",
+      "character": "mokha",
+      "expression": "한숨",
+      "line": 34
+    },
+    {
+      "type": "dialogue",
+      "speaker": "mokha",
+      "text": "\"아니... '진짜 한결같다'라는 생각을 하고 있었어.\"",
+      "line": 36
+    },
+    {
+      "type": "dialogue",
+      "speaker": "user",
+      "text": "\"아니 그치만 중요한 일정이라고.\"",
+      "line": 39
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "금요일에는 보상이 초기화되는 보스가 있단 말이다. 이번 주에 못잡아서 오늘 못잡고 자버리면 조금 슬프단 말이지.",
+      "line": 42
+    },
+    {
+      "type": "show",
+      "character": "mokha",
+      "expression": "걱정",
+      "line": 44
+    },
+    {
+      "type": "dialogue",
+      "speaker": "mokha",
+      "text": "\"저번처럼 새벽까지 하는건 아니지?\"",
+      "line": 46
+    },
+    {
+      "type": "dialogue",
+      "speaker": "user",
+      "text": "\"저번? ...아\"",
+      "line": 49
+    },
+    {
+      "type": "effect",
+      "id": "blur",
+      "line": 51
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "어렵지 않게 기억이 났다.",
+      "line": 53
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "예전에 신나게 밤새 게임을 하다가 다음 날까지가 마감이던 과제가 있어가지고 고생했었지.",
+      "line": 54
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "그 와중에 플레이 기록을 목하에게 들켜가지고 나중에 한소리 들은건 덤이었다.",
+      "line": 55
+    },
+    {
+      "type": "effect",
+      "id": "unblur",
+      "line": 57
+    },
+    {
+      "type": "dialogue",
+      "speaker": "user",
+      "text": "\"이번엔 진짜 일찍 잘꺼야\"",
+      "line": 59
+    },
+    {
+      "type": "show",
+      "character": "mokha",
+      "expression": "대화",
+      "line": 61
+    },
+    {
+      "type": "dialogue",
+      "speaker": "mokha",
+      "text": "\"몇 시?\"",
+      "line": 63
+    },
+    {
+      "type": "dialogue",
+      "speaker": "user",
+      "text": "\"두 시.\"",
+      "line": 66
+    },
+    {
+      "type": "show",
+      "character": "mokha",
+      "expression": "지그시",
+      "line": 68
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "어딘가 불만이 있는 듯, 살짝 가늘어진 눈빛이 내게 달라붙었다.",
+      "line": 70
+    },
+    {
+      "type": "dialogue",
+      "speaker": "mokha",
+      "text": "\"보통 그걸 일찍 잔다고 하지는 않아, 오빠.\"",
+      "line": 73
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "정론이었다.",
+      "line": 76
+    },
+    {
+      "type": "dialogue",
+      "speaker": "user",
+      "text": "\"...저번보다는 일찍 자긴 해.\"",
+      "line": 79
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "그리고 이어지는 궤변",
+      "line": 82
+    },
+    {
+      "type": "show",
+      "character": "mokha",
+      "expression": "못마땅",
+      "line": 84
+    },
+    {
+      "type": "dialogue",
+      "speaker": "mokha",
+      "text": "\"...맞는 말이긴 한데.\"",
+      "line": 86
+    },
+    {
+      "type": "dialogue",
+      "speaker": "user",
+      "text": "\"아, 턱 조심해.\"",
+      "line": 89
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "불리한 주제는 자연스럽게 회피한다. 에스컬레이터가 지금 끝나서 다행이야.",
+      "line": 92
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "...다만 오늘은 빡겜해서 빨리 잡고 잘 수 있도록 노력하기로 했다.",
+      "line": 93
+    },
+    {
+      "type": "effect",
+      "id": "dip",
+      "line": 95
+    },
+    {
+      "type": "background",
+      "id": "subway_gate",
+      "line": 96
+    },
+    {
+      "type": "se",
+      "id": "card",
+      "line": 98
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "'삑'",
+      "line": 99
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "우리 둘은 나란히 교통카드를 찍었다.",
+      "line": 101
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "개찰구를 지나자 목하가 전광판을 올려다본다.",
+      "line": 103
+    },
+    {
+      "type": "show",
+      "character": "mokha",
+      "expression": "목하",
+      "line": 105
+    },
+    {
+      "type": "dialogue",
+      "speaker": "mokha",
+      "text": "\"오빠는 저쪽이지?\"",
+      "line": 107
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "목하가 반대편 승강장으로 향하는 계단을 가리켰다.",
+      "line": 110
+    },
+    {
+      "type": "dialogue",
+      "speaker": "user",
+      "text": "\"음... 맞지?\"",
+      "line": 113
+    },
+    {
+      "type": "dialogue",
+      "speaker": "mokha",
+      "text": "\"그러면 여기서 헤어지자.\"",
+      "line": 116
+    },
+    {
+      "type": "dialogue",
+      "speaker": "user",
+      "text": "\"왜?\"",
+      "line": 119
+    },
+    {
+      "type": "show",
+      "character": "mokha",
+      "expression": "얼탱",
+      "line": 121
+    },
+    {
+      "type": "dialogue",
+      "speaker": "mokha",
+      "text": "\"왜냐니. 오빠는 지하철이 반대쪽이니까 그렇지.\"",
+      "line": 123
+    },
+    {
+      "type": "dialogue",
+      "speaker": "user",
+      "text": "\"그렇지.\"",
+      "line": 126
+    },
+    {
+      "type": "dialogue",
+      "speaker": "mokha",
+      "text": "\"그럼 절로 가야지.\"",
+      "line": 129
+    },
+    {
+      "type": "dialogue",
+      "speaker": "user",
+      "text": "\"너 가는거 보고 갈껀데.\"",
+      "line": 132
+    },
+    {
+      "type": "show",
+      "character": "mokha",
+      "expression": "지그시",
+      "line": 134
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "목하가 고개를 내쪽으로 돌렸다.",
+      "line": 135
+    },
+    {
+      "type": "dialogue",
+      "speaker": "mokha",
+      "text": "\"굳이?\"",
+      "line": 138
+    },
+    {
+      "type": "dialogue",
+      "speaker": "user",
+      "text": "\"굳이.\"",
+      "line": 141
+    },
+    {
+      "type": "dialogue",
+      "speaker": "mokha",
+      "text": "\"...그러다가 오빠 지하철 놓칠텐데\"",
+      "line": 144
+    },
+    {
+      "type": "dialogue",
+      "speaker": "user",
+      "text": "\"몇 분만 기다리면 다음꺼 오는데, 그거 타면 돼.\"",
+      "line": 147
+    },
+    {
+      "type": "effect",
+      "id": "pause",
+      "line": 150
+    },
+    {
+      "type": "dialogue",
+      "speaker": "mokha",
+      "text": "\"...\"",
+      "line": 150
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "그렇게 몇 초간 서로의 시선이 마주한걸까. 슬슬 이정도면 눈싸움이 아닌가 싶을 지점에서 목하가 작게 웃었다.",
+      "line": 153
+    },
+    {
+      "type": "show",
+      "character": "mokha",
+      "expression": "작게 웃음",
+      "line": 155
+    },
+    {
+      "type": "effect",
+      "id": "resume",
+      "line": 157
+    },
+    {
+      "type": "dialogue",
+      "speaker": "mokha",
+      "text": "\"하하, 오빠를 누가 말려. 오빠 마음대로 해.\"",
+      "line": 157
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "나는 어깨를 으쓱이며 대답했다.",
+      "line": 160
+    },
+    {
+      "type": "dialogue",
+      "speaker": "user",
+      "text": "\"이미 그러고 있는데.\"",
+      "line": 163
+    },
+    {
+      "type": "dialogue",
+      "speaker": "mokha",
+      "text": "\"진짜 말 안 들어.\"",
+      "line": 166
+    },
+    {
+      "type": "effect",
+      "id": "close",
+      "line": 168
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "그렇게 반대편 승강장으로 가는 도중에 목하가 귓가에 얼굴을 가까이 댔다.",
+      "line": 168
+    },
+    {
+      "type": "show",
+      "character": "mokha",
+      "expression": "기본",
+      "line": 170
+    },
+    {
+      "type": "dialogue",
+      "speaker": "mokha",
+      "text": "\"그래도 오늘은 일찍 자는거야?\"",
+      "line": 172
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "아, 넘긴 줄 알았는데. 이러면 진짜 오늘은 스피드런 확정이었다.",
+      "line": 174
+    }
+  ]
+}

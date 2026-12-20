@@ -1,0 +1,251 @@
+{
+  "id": "ch0_3",
+  "name": "승강장",
+  "events": [
+    {
+      "type": "background",
+      "id": "subway_platform",
+      "line": 5
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "금요일 저녁이라 승강장에는 사람이 많다.",
+      "line": 8
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "퇴근하는 직장인과 학생들 사이를 지나 적당히 사람이 없는 위치까지 함께 걸어갔다.",
+      "line": 9
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "전광판에는 열차가 곧 도착한다고 표시되어 있다.",
+      "line": 10
+    },
+    {
+      "type": "show",
+      "character": "mokha",
+      "expression": "기본",
+      "line": 12
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "목하는 안전선에서 조금 떨어진 곳에 멈춰섰다.",
+      "line": 13
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "나도 목하를 따라 나란히 그 옆에 섰다.",
+      "line": 14
+    },
+    {
+      "type": "dialogue",
+      "speaker": "mokha",
+      "text": "\"오빠 이제 진짜 가도 되는데.\"",
+      "line": 17
+    },
+    {
+      "type": "dialogue",
+      "speaker": "user",
+      "text": "\"...왜 자꾸 보내려 해.\"",
+      "line": 20
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "고개를 돌려 목하와 마주봤다. 그러자 미안한 듯 보이는 목하의 표정이 눈에 들어왔다.",
+      "line": 22
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "나는 목하의 손을 조심스레 잡았다.",
+      "line": 24
+    },
+    {
+      "type": "dialogue",
+      "speaker": "user",
+      "text": "\"그러면, 너 타는 거까지만 보고 갈께.\"",
+      "line": 26
+    },
+    {
+      "type": "show",
+      "character": "mokha",
+      "expression": "웃음",
+      "line": 28
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "그러자 목하가 작게 웃음지으며 살며시 고개를 끄덕였다.",
+      "line": 29
+    },
+    {
+      "type": "se",
+      "id": "announce",
+      "line": 31
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "'곧 열차가 들어옵니다.'",
+      "line": 33
+    },
+    {
+      "type": "effect",
+      "id": "approach",
+      "line": 35
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "슬슬 시간이 되었는지 방송이 들려오며 지하철이 달려오는 진동이 느껴졌다.",
+      "line": 35
+    },
+    {
+      "type": "effect",
+      "id": "light",
+      "line": 36
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "곧이어 터널 안쪽에서 빛이 희미하게 가까워지는 듯 보였다.",
+      "line": 36
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "목하가 고개를 돌렸다.",
+      "line": 38
+    },
+    {
+      "type": "dialogue",
+      "speaker": "mokha",
+      "text": "\"왔다.\"",
+      "line": 41
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "곧이어 사람들이 탑승 위치쪽으로 움직이기 시작했다.",
+      "line": 43
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "나와 목하도 사람들을 따라서 조금 앞으로 나갔다.",
+      "line": 44
+    },
+    {
+      "type": "dialogue",
+      "speaker": "user",
+      "text": "\"집 가면 연락할께.\"",
+      "line": 47
+    },
+    {
+      "type": "show",
+      "character": "mokha",
+      "expression": "의문",
+      "line": 49
+    },
+    {
+      "type": "dialogue",
+      "speaker": "mokha",
+      "text": "\"음? 조금 전까지만 해도 게임한다고 하지 않았던가?\"",
+      "line": 51
+    },
+    {
+      "type": "dialogue",
+      "speaker": "user",
+      "text": "\"...\"",
+      "line": 54
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "완패였다.",
+      "line": 57
+    },
+    {
+      "type": "hide",
+      "character": "mokha",
+      "fall": false,
+      "line": 59
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "목하가 웃으면서 다시 선로쪽을 바라봤다.",
+      "line": 60
+    },
+    {
+      "type": "effect",
+      "id": "near",
+      "line": 61
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "열차의 불빛이 가까워지는게 느껴졌다.",
+      "line": 61
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "그 순간.",
+      "line": 63
+    },
+    {
+      "type": "se",
+      "id": "ring",
+      "line": 65
+    },
+    {
+      "type": "dialogue",
+      "speaker": "user",
+      "text": "\"......?\"",
+      "line": 68
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "갑자기 이상한 소리가 들렸다.",
+      "line": 71
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "아주 짧게. 무엇인가 익숙한 거 같은...",
+      "line": 72
+    },
+    {
+      "type": "show",
+      "character": "mokha",
+      "expression": "의문",
+      "line": 74
+    },
+    {
+      "type": "effect",
+      "id": "focus",
+      "line": 76
+    },
+    {
+      "type": "dialogue",
+      "speaker": "mokha",
+      "text": "\"오빠?\"",
+      "line": 76
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "잠시 멍하니 있으니 목하가 걱정하듯 바라보고 있었다.",
+      "line": 79
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>드리밍 캐치 · Dreaming Catch</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/title.css">
+<link rel="stylesheet" href="css/dialogue.css">
+<link rel="stylesheet" href="css/menu.css">
+<link rel="stylesheet" href="css/animation.css">
+</head>
+<body>
+<main id="game" data-mode="loading">
+  <section id="title">
+    <div id="street"></div><div class="veil"></div><div id="hero"></div>
+    <div id="stars"></div>
+    <div class="start">
+      <h1><img src="assets/ui/title.svg" alt="드리밍 캐치"><span>Dreaming Catch</span></h1>
+      <nav>
+        <button data-do="start">처음부터</button>
+        <button data-do="continue" disabled>이어하기</button>
+        <button data-do="load">불러오기</button>
+        <button data-do="config">환경설정</button>
+        <button data-do="credits">크레딧</button>
+      </nav>
+    </div>
+    <div class="utility">
+      <button data-do="mute" aria-label="음소거" title="음소거"><svg viewBox="0 0 24 24"><path d="M3 9H7L13 4V20L7 15H3Z"/><path class="waves" d="M16 8Q20 12 16 16M19 5Q26 12 19 19"/><path class="muted" d="M16 9L22 15M22 9L16 15"/></svg></button>
+      <button data-do="full" aria-label="전체화면" title="전체화면"><svg viewBox="0 0 24 24"><path d="M3 9V4H9 M15 4H21V9 M3 15V20H9 M15 20H21V15"/></svg></button>
+    </div>
+  </section>
+  <section id="stage">
+    <div id="world">
+      <div id="bg"></div><div id="lights"></div><div id="actor"></div>
+      <div id="shade"></div>
+    </div>
+    <div id="dream"></div><div id="phone"></div>
+    <div id="dialog">
+      <div id="name"></div><div id="text"></div><i id="next"></i>
+      <nav id="quick">
+        <button data-do="log">LOG</button><button data-do="auto">AUTO</button>
+        <button data-do="skip">SKIP</button><button data-do="save">SAVE</button>
+        <button data-do="load">LOAD</button><button data-do="config">CONFIG</button>
+        <button data-do="hide">HIDE</button><button data-do="menu" aria-label="메뉴">☰</button>
+      </nav>
+    </div>
+    <div id="cover"></div>
+  </section>
+  <section id="end"><div>PROLOGUE<b>END</b></div><button data-do="start">처음부터 다시 플레이</button><button data-do="title">타이틀로 돌아가기</button></section>
+  <section id="modal" hidden role="dialog" aria-modal="true"><article>
+    <header><h2></h2><button data-do="close" aria-label="닫기">×</button></header>
+    <div id="panel"></div></article>
+  </section>
+  <aside id="toast" role="status"></aside>
+  <div id="loading">✦</div>
+</main>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

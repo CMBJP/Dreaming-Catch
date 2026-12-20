@@ -1,0 +1,151 @@
+{
+  "id": "ch0_4",
+  "name": "사고",
+  "events": [
+    {
+      "type": "effect",
+      "id": "dim",
+      "line": 3
+    },
+    {
+      "type": "se",
+      "id": "rush",
+      "line": 5
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "열차 소리가 점점 커지는게 들려오며 열차가 만들어낸 바람이 승강장 안으로 들어왔다.",
+      "line": 7
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "목하 뒤로 열차가 다가오는게 보인다.",
+      "line": 9
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "그리고 그 순간.",
+      "line": 11
+    },
+    {
+      "type": "se",
+      "id": "hit",
+      "line": 13
+    },
+    {
+      "type": "se",
+      "id": "ring",
+      "line": 14
+    },
+    {
+      "type": "show",
+      "character": "mokha",
+      "expression": "놀람",
+      "line": 15
+    },
+    {
+      "type": "dialogue",
+      "speaker": "mokha",
+      "text": "\"...!!\"",
+      "line": 17
+    },
+    {
+      "type": "hide",
+      "character": "mokha",
+      "fall": true,
+      "line": 19
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "목하의 몸이 갑자기 앞으로 밀려났다.",
+      "line": 21
+    },
+    {
+      "type": "effect",
+      "id": "slow",
+      "line": 22
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "균형을 잃은 몸이 앞으로 쏠리며 몸이 승강장을 벗어난다.",
+      "line": 22
+    },
+    {
+      "type": "effect",
+      "id": "cry",
+      "line": 25
+    },
+    {
+      "type": "dialogue",
+      "speaker": "user",
+      "text": "\"목하야!\"",
+      "line": 25
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "반사적으로 손을 뻗었다.",
+      "line": 28
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "넘어지는 목하의 시선과 내 시선이 서로 마주쳤다.",
+      "line": 29
+    },
+    {
+      "type": "se",
+      "id": "rush",
+      "line": 31
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "거리가 빠르게 좁혀졌다.",
+      "line": 32
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "손을 뻗어보지만 부족하다.",
+      "line": 33
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "손끝이. 지하철이.",
+      "line": 35
+    },
+    {
+      "type": "effect",
+      "id": "glare",
+      "line": 36
+    },
+    {
+      "type": "dialogue",
+      "speaker": null,
+      "text": "닿을 듯 말 듯 가까워지는 그 순간.",
+      "line": 36
+    },
+    {
+      "type": "se",
+      "id": "crash",
+      "line": 37
+    },
+    {
+      "type": "effect",
+      "id": "black",
+      "line": 38
+    },
+    {
+      "type": "bgm",
+      "id": null,
+      "line": 39
+    }
+  ]
+}
